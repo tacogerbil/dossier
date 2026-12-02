@@ -1,4 +1,1 @@
-services:
-  app:
-    ports:
-      - "3005:3000"
+
